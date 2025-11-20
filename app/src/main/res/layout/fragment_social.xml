@@ -1,0 +1,220 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/linearLayout2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+
+    <LinearLayout
+        android:id="@+id/customBottomNav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Scan -->
+        <LinearLayout
+            android:id="@+id/navScan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/btnScan"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="Scan Icon"
+                android:src="@drawable/scan"
+                app:srcCompat="@drawable/scan" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scan"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Create -->
+        <LinearLayout
+            android:id="@+id/navCreate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/btnCreate"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="Create Icon"
+                android:src="@drawable/create"
+                app:srcCompat="@drawable/create" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- History -->
+        <LinearLayout
+            android:id="@+id/navHistory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/btnHistory"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="History Icon"
+                android:src="@drawable/history"
+                app:srcCompat="@drawable/history" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="History"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnTextA"
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="55dp"
+        android:layout_marginTop="191dp"
+        android:layout_marginEnd="56dp"
+        android:layout_marginBottom="475dp"
+        android:backgroundTint="#2F1140E0"
+        android:drawableLeft="@drawable/insta"
+        android:text="Instagram"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnTextPDF"
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="51dp"
+        android:layout_marginTop="438dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="228dp"
+        android:backgroundTint="#2F1140E0"
+        android:drawableLeft="@drawable/linkdin"
+        android:text="Linkdin"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnTextDM"
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="51dp"
+        android:layout_marginTop="519dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="147dp"
+        android:backgroundTint="#2F1140E0"
+        android:drawableLeft="@drawable/youtube"
+        android:text="Youtube"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnTextITF"
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="51dp"
+        android:layout_marginTop="358dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="308dp"
+        android:backgroundTint="#2F1140E0"
+        android:drawableLeft="@drawable/facebook"
+        android:text="Facebook"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnText128"
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="55dp"
+        android:layout_marginTop="274dp"
+        android:layout_marginEnd="56dp"
+        android:layout_marginBottom="392dp"
+        android:backgroundTint="#2F1140E0"
+        android:drawableLeft="@drawable/teligram"
+        android:text="Teligram"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnTextE"
+        android:layout_width="300dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="55dp"
+        android:layout_marginTop="109dp"
+        android:layout_marginEnd="56dp"
+        android:layout_marginBottom="557dp"
+        android:backgroundTint="#2F1140E0"
+        android:drawableLeft="@drawable/whatsapp"
+        android:text="Whatsapp"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:iconSize="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />   <!-- Left side icon -->
+</androidx.constraintlayout.widget.ConstraintLayout>

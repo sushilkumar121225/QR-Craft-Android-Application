@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <!-- Top Row -->
+
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="347dp"
+        android:layout_marginBottom="683dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Settings"
+        android:src="@drawable/settings"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!-- Camera Icon -->
+
+    <!-- Middle Buttons -->
+
+    <!-- Custom Bottom Navigation -->
+
+    <ImageView
+        android:id="@+id/imgCamera"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginStart="101dp"
+        android:layout_marginTop="112dp"
+        android:layout_marginEnd="118dp"
+        android:layout_marginBottom="432dp"
+        android:contentDescription="Camera"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnScanQr"
+        android:layout_width="195dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="107dp"
+        android:layout_marginTop="461dp"
+        android:layout_marginEnd="109dp"
+        android:layout_marginBottom="224dp"
+        android:backgroundTint="#2F1140E0"
+        android:fontFamily="@font/timmana"
+        android:text="Scan QR"
+        android:textAllCaps="false"
+        android:textColor="#070707"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnScanIm"
+        android:layout_width="195dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="107dp"
+        android:layout_marginTop="533dp"
+        android:layout_marginEnd="109dp"
+        android:layout_marginBottom="138dp"
+        android:backgroundTint="#2F1140E0"
+        android:fontFamily="@font/timmana"
+        android:text="Scan Image"
+        android:textAllCaps="false"
+        android:textColor="#090909"
+        android:textSize="24sp"
+        app:cornerRadius="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/customBottomNav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:backgroundTint="#CCCED0"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Scan -->
+        <LinearLayout
+            android:id="@+id/navScan"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/btnScan"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="Scan Icon"
+                android:src="@drawable/scan"
+                app:srcCompat="@drawable/scan" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scan"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Create -->
+        <LinearLayout
+            android:id="@+id/navCreate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/btnCreate"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="Create Icon"
+                android:src="@drawable/create"
+                app:srcCompat="@drawable/create" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- History -->
+        <LinearLayout
+            android:id="@+id/navHistory"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/btnHistory"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:contentDescription="History Icon"
+                android:src="@drawable/history"
+                app:srcCompat="@drawable/history" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="History"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtMsg"
+        android:layout_width="196dp"
+        android:layout_height="87dp"
+        android:layout_marginStart="111dp"
+        android:layout_marginTop="344dp"
+        android:layout_marginEnd="104dp"
+        android:layout_marginBottom="300dp"
+        android:fontFamily="@font/alkatra"
+        android:text="Simply click on Scan QR and grant camera permission"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

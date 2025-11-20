@@ -1,0 +1,94 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Camera permission -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Declare camera as optional -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo_main"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_main"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QRCraft"
+        tools:targetApi="31">
+
+        <!-- Create Activity (tab pages: General, Barcode, Social) -->
+        <activity
+            android:name=".create.CreateActivity"
+            android:exported="false"
+            android:label="Create" />
+
+        <!-- SplashActivity is the LAUNCHER -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/SplashTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 1. MainActivity (home page) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="@string/app_name" />
+
+        <activity android:name=".settings.SettingsActivity" />
+        <activity android:name=".settings.AboutActivity" />
+        <activity android:name=".settings.Developer" />
+<!--        <activity android:name=".idcard.IdActivity" />-->
+<!--        <activity android:name=".idcard.GenerateActivity" />-->
+        <activity android:name=".home.ResultActivity" />
+        <activity
+            android:name=".home.QrScannerActivity"
+            android:exported="false"
+            android:label="QR Scanner" />
+
+        <!-- 2. Create Page -->
+        <activity android:name=".general.Text"/>
+        <activity android:name=".general.Event"/>
+        <activity android:name=".general.Contact" />
+        <activity android:name=".general.Phone" />
+        <activity android:name=".general.Email" />
+        <activity android:name=".general.Location" />
+
+        <activity android:name=".barcode.Ean13" />
+        <activity android:name=".barcode.Ean8" />
+        <activity android:name=".barcode.UpcE" />
+        <activity android:name=".barcode.UpcA" />
+        <activity android:name=".barcode.Code" />
+        <activity android:name=".barcode.Itf" />
+        <activity android:name=".barcode.Pdf" />
+        <activity android:name=".barcode.DataM" />
+        <activity android:name=".barcode.Instruct" />
+
+        <activity android:name=".social.Whatsapp" />
+        <activity android:name=".social.Instagram" />
+        <activity android:name=".social.Teligram" />
+        <activity android:name=".social.Facebook" />
+        <activity android:name=".social.Linkdin" />
+        <activity android:name=".social.Youtube" />
+
+        <!-- 3. History Page -->
+        <activity
+            android:name=".history.HistoryActivity"
+            android:exported="false"
+            android:label="History" />
+
+        <!-- Preloaded fonts -->
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+
+    </application>
+</manifest>

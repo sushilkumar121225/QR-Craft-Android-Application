@@ -1,0 +1,66 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/relativeLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- App Logo -->
+
+    <!-- App Name -->
+
+    <!-- Powered by text -->
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="227dp"
+        android:layout_height="206dp"
+        android:layout_marginStart="92dp"
+        android:layout_marginTop="147dp"
+        android:layout_marginEnd="92dp"
+        android:layout_marginBottom="378dp"
+        android:contentDescription="App Logo"
+        android:foreground="@drawable/logo_main"
+        android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/appName"
+        android:layout_width="220dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="92dp"
+        android:layout_marginTop="381dp"
+        android:layout_marginEnd="99dp"
+        android:layout_marginBottom="270dp"
+        android:fontFamily="@font/alkatra"
+        android:text="QR Craft"
+        android:textColor="@color/black"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/poweredBy"
+        android:layout_width="301dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="66dp"
+        android:layout_marginTop="622dp"
+        android:layout_marginEnd="44dp"
+        android:layout_marginBottom="65dp"
+        android:fontFamily="@font/lemonada_light"
+        android:text="Powered by: Sushil Kumar"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

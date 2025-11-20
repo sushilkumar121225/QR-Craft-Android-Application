@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">QR Craft</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="search_icon">Search</string>
+    <string name="enable_dark_mode">Enable Dark Mode</string>
+    <string name="version_1.0">Version 1.0</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="feedback">Feedback</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="share">Share app with friends</string>
+    <string name="about">About</string>
+    <string name="clear">Clear Scan History</string>>
+    <string name="captcha_label">Captcha</string>
+
+    <string name="back_button">Back</string>
+    <string name="home_button">Home</string>
+    <string name="dev_image">Developer Image</string>
+    <string name="guide_image">Guide Image</string>
+
+    <string-array name="professions_array">
+        <item>Select Profession</item>
+        <item>Student</item>
+        <item>Teacher</item>
+        <item>Engineer</item>
+        <item>Farmer</item>
+        <item>Doctor</item>
+    </string-array>
+
+    <!-- Captcha messages -->
+    <string name="captcha_matched">Captcha matched</string>
+    <string name="invalid_captcha">Invalid captcha</string>
+    <string name="not_selected">Not Selected</string>
+
+    <style name="SettingItemStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">@drawable/round_card_bg</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+</resources>
